@@ -3,3 +3,7 @@ __pycache__/
 *.dat
 .DS_Store
 *.pyc
+.env
+.env.*
+!.env.tpl
+!.env.example
